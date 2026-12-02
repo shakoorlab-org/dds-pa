@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/paqos",
+    "crates/paqos-cli",
+    "crates/paqos-bench",
+]
+default-members = ["crates/paqos", "crates/paqos-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/shakoorlab-org/dds-pa"
+authors = ["DDS-PA Authors"]
+readme = "README.md"
+
+[workspace.dependencies]
+paqos = { path = "crates/paqos", version = "0.1.0" }
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+thiserror = "2"
+clap = { version = "4", features = ["derive"] }
+criterion = { version = "0.5", features = ["html_reports"] }
+proptest = "1"
+hex = "0.4"
+csv = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }

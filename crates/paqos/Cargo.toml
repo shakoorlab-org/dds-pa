@@ -1,0 +1,33 @@
+[package]
+name = "paqos"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Policy-Auditable QoS classification for Physical AI pub/sub (DDS-PA)"
+repository.workspace = true
+keywords = ["dds", "qos", "middleware", "physical-ai", "realtime"]
+categories = ["network-programming", "embedded"]
+
+[features]
+default = ["std"]
+# Full crate: policy tables, digests, audit, wire formats, property checks.
+# Without it (`default-features = false`) only the no_std classification core
+# builds: QCD, link tier, PHB and the `lut` lookup module (used by the H5
+# Cortex-M firmware).
+std = ["dep:sha2", "dep:serde", "dep:thiserror", "dep:hex"]
+
+[dependencies]
+sha2 = { workspace = true, optional = true }
+serde = { workspace = true, optional = true }
+thiserror = { workspace = true, optional = true }
+hex = { workspace = true, optional = true }
+
+[dev-dependencies]
+proptest = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+criterion = { workspace = true }
+
+[[bench]]
+name = "classify"
+harness = false

@@ -1,0 +1,19 @@
+[package]
+name = "paqos-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Policy authoring, lint, Merkle sign, and eval helpers for DDS-PA"
+
+[[bin]]
+name = "paqos"
+path = "src/main.rs"
+
+[dependencies]
+paqos = { workspace = true }
+clap = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+hex = { workspace = true }
+sha2 = { workspace = true }

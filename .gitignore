@@ -1,0 +1,4 @@
+target/
+policies/examples/*.json
+policies/examples/*.sig
+.DS_Store
