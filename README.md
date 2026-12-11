@@ -16,7 +16,7 @@ This repository holds the Rust library, its command-line tools, and the harness 
 | `docs/testbed.md` | The hardware used in the test campaigns. |
 | `formal/PROPERTIES.md` | The structural properties that the tests check for every table entry. |
 | `testbed/h9` | Campaign H9: protocol, trial plan, endpoint source, runner, analysis scripts, and the tables that the endpoints loaded. |
-| `results/h9` | Campaign H9: per-trial analyses, the summary, an independent recount, and a streaming replay of the copy and gap tests. |
+| `results/h9` | Campaign H9: per-trial analyses, the summary, an independent recount, a streaming replay of the copy and gap tests, and an enumeration of single-bit table corruptions. |
 | `testbed/h10` | Campaign H10: protocol, trial plan, endpoint source, runner, and analysis script. |
 | `results/h10` | Campaign H10: per-trial analyses and the summary. |
 

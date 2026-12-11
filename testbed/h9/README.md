@@ -18,7 +18,8 @@ H9 is the main hardware campaign of the paper. A TS-7970 published four streams 
 | `analysis/analyze_h9_v2.py`, `analysis/reanalyze_h9.py` | The corrected analysis (see below). |
 | `analysis/audit_h9_counts.py` | A recount from the raw logs that shares no code with either analysis script. |
 | `analysis/replay_h9_streaming.py` | A replay of the recorded receipts through a streaming form of the copy and gap tests (one open record per stream). Added after the campaign. It writes `results/h9/h9-streaming-replay.json`. |
-| `../../results/h9/` | Per-trial analyses, the campaign summary, the correction record, and the recount. |
+| `analysis/enumerate_table_flips.py` | An enumeration of every single-bit corruption of the publisher's table under the H9 workload. It repeats the sending logic of the endpoint and runs no hardware. It first has to reproduce the carried samples, the copies, and the report failures that the per-trial analyses record. Added after the campaign. It writes `results/h9/table-flip-enumeration.json`. |
+| `../../results/h9/` | Per-trial analyses, the campaign summary, the correction record, the recount, the streaming replay, and the enumeration of table corruptions. |
 
 ## Build
 
@@ -46,3 +47,11 @@ H9_ARCHIVE=/path/to/testbed H9_AUDIT_OUT=h9-count-audit.json python3 analysis/au
 ```
 
 `H9_ARCHIVE` names a folder that holds `h9/` (this folder) and `results/h9/trials/` (the logs).
+
+The enumeration of table corruptions needs no logs. It reads the three tables in `policy/` and the per-trial analyses in `results/h9/analysis-v2/`.
+
+```bash
+python3 analysis/enumerate_table_flips.py
+```
+
+Of the 524,288 single-bit corruptions of the table, 320 touch one of the 20 entries that the workload looks up. The report check flags 270 of them. Under the other 50, no sample of the corrupted entry is delivered, so no report shows the corruption.

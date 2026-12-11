@@ -1,0 +1,47 @@
+{
+ "corruptions_in_an_entry_looked_up": 320,
+ "entries": 32768,
+ "entries_looked_up": 20,
+ "entries_used_by_a_delivered_sample": 19,
+ "flagged_by_the_report_check": 270,
+ "no_sample_delivered_by_cause": {
+  "admit_bit_cleared": 19,
+  "downsampling_leaves_no_sample": 15,
+  "entry_that_the_policy_sheds": 16
+ },
+ "no_sample_of_the_entry_delivered": 50,
+ "note": "Enumeration with the sending logic of the H9 endpoint. No bench run.",
+ "percent_of_all_corruptions": 0.061,
+ "reproduces_the_bench": {
+  "reference_arm_carried_and_copies": {
+   "c0": {
+    "carried": 240,
+    "copies": 960
+   },
+   "c1": {
+    "carried": 240,
+    "copies": 420
+   },
+   "c3": {
+    "carried": 487,
+    "copies": 487
+   },
+   "c5": {
+    "carried": 195,
+    "copies": 195
+   }
+  },
+  "report_failures_per_trial": {
+   "skew-corrupt-entry": 210,
+   "skew-stale-table": 75
+  },
+  "trials_compared": 90
+ },
+ "single_bit_corruptions": 524288,
+ "tables": {
+  "policy-1.0.0.bin": "afed67f0b9a7ca3e8989cdfa89e3e8312b0e9b4100b82f6dc65223acbe4fa412",
+  "policy-1.1.0-corrupt.bin": "81a8be01a915a61c7e9014077dde6f3a63e2ae8ef48fe77a5ba0e9eee27c139e",
+  "policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b"
+ },
+ "withheld_against_the_policy_and_declared": 34
+}
