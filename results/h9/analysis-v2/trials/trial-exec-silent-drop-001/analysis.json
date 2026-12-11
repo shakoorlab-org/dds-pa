@@ -1,0 +1,124 @@
+{
+ "all_matched_delay_ms": 1217.145211,
+ "analysis_schema": "dds-pa-h9-analysis/v2",
+ "arm": "exec-silent-drop",
+ "carried_not_delivered": 0,
+ "checked_samples": 1047,
+ "checks": {
+  "admission": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "audit_fail": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "decimation": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "descriptor": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "omission": {
+   "detected": 115,
+   "false_alarms": 0,
+   "flagged": 115,
+   "missed": 0,
+   "present": 115
+  },
+  "redundancy": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "reliability": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  }
+ },
+ "complete": true,
+ "consistent_samples": 934,
+ "end_record_violation_ids": 2,
+ "false_alarm_total": 0,
+ "match_delay_ms": 311.791614,
+ "matched_endpoints": 8,
+ "missed_total": 0,
+ "operator_events": {
+  "audit_fail": 0,
+  "band_refused": 0,
+  "treatment_violation": 115
+ },
+ "problems": [],
+ "refused_bands": [],
+ "run_id": "h9-afd3db78af12",
+ "streams": {
+  "c0": {
+   "carried": 216,
+   "copies_received": 864,
+   "copies_sent": 864,
+   "delivered": 216,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 105.348219,
+   "gap_ms_p99": 103.80824331999999,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 240
+  },
+  "c1": {
+   "carried": 216,
+   "copies_received": 378,
+   "copies_sent": 378,
+   "delivered": 216,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 105.389365,
+   "gap_ms_p99": 104.73732823999997,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 240
+  },
+  "c3": {
+   "carried": 439,
+   "copies_received": 439,
+   "copies_sent": 439,
+   "delivered": 439,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 160.55646,
+   "gap_ms_p99": 82.15135636,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 600
+  },
+  "c5": {
+   "carried": 176,
+   "copies_received": 176,
+   "copies_sent": 176,
+   "delivered": 176,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 800.865809,
+   "gap_ms_p99": 402.60024476,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 600
+  }
+ },
+ "trial": "trial-exec-silent-drop-001"
+}

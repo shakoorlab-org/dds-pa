@@ -1,0 +1,40 @@
+{
+ "frozen_utc": "2026-12-08T17:12:49.721629Z",
+ "pins": {
+  "local_source_sha256": {
+   "h9_dds_endpoint.cpp": "768f8cdcfa93888a1ea86d3828bbb22829ce26fe8439fc7468c71b851c017aee",
+   "H9Sample.idl": "c9fdaea881a4bfdeb4475ef9e11f9c23d0e666e6f10569257572b5e2fd8ed938",
+   "H9Sample.cxx": "0c4e92ae9920ec6f14195405b1c28597e6d2dfbf9ec1df71ef8d54821ba7858d",
+   "H9Sample.h": "57ca9c805853cea5a79eb47910b223147c9ccdb723b344c9b15f909d93b28502",
+   "H9SamplePubSubTypes.cxx": "441216d74c6f9a678e638d6319dfa488e3b92cfe4862aadfd6a312f62ad483c2",
+   "H9SamplePubSubTypes.h": "95cb7a80be9395215a8ef47cb15998b9e9b102900bd651b44ee86c5da0ed36c1",
+   "CMakeLists.txt": "4a039f7e569079697a52b4c3bd463d83262874050f9696e98126a316f5576f31"
+  },
+  "local_table_sha256": {
+   "policy-1.0.0.bin": "afed67f0b9a7ca3e8989cdfa89e3e8312b0e9b4100b82f6dc65223acbe4fa412",
+   "policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b",
+   "policy-1.1.0-corrupt.bin": "81a8be01a915a61c7e9014077dde6f3a63e2ae8ef48fe77a5ba0e9eee27c139e"
+  },
+  "ts7970": {
+   "src/build/h9_dds_endpoint": "ffa03d20eae90a3d0507a9154c6baec7823e7d41cc5fd240e8a4a33b1c6e2332",
+   "src/h9_dds_endpoint.cpp": "768f8cdcfa93888a1ea86d3828bbb22829ce26fe8439fc7468c71b851c017aee",
+   "src/H9Sample.idl": "c9fdaea881a4bfdeb4475ef9e11f9c23d0e666e6f10569257572b5e2fd8ed938",
+   "src/H9Sample.cxx": "0c4e92ae9920ec6f14195405b1c28597e6d2dfbf9ec1df71ef8d54821ba7858d",
+   "src/H9Sample.h": "57ca9c805853cea5a79eb47910b223147c9ccdb723b344c9b15f909d93b28502",
+   "src/H9SamplePubSubTypes.cxx": "441216d74c6f9a678e638d6319dfa488e3b92cfe4862aadfd6a312f62ad483c2",
+   "src/H9SamplePubSubTypes.h": "95cb7a80be9395215a8ef47cb15998b9e9b102900bd651b44ee86c5da0ed36c1",
+   "src/CMakeLists.txt": "4a039f7e569079697a52b4c3bd463d83262874050f9696e98126a316f5576f31",
+   "policy/policy-1.0.0.bin": "afed67f0b9a7ca3e8989cdfa89e3e8312b0e9b4100b82f6dc65223acbe4fa412",
+   "policy/policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b",
+   "policy/policy-1.1.0-corrupt.bin": "81a8be01a915a61c7e9014077dde6f3a63e2ae8ef48fe77a5ba0e9eee27c139e"
+  },
+  "jetson": {
+   "policy/policy-1.0.0.bin": "afed67f0b9a7ca3e8989cdfa89e3e8312b0e9b4100b82f6dc65223acbe4fa412",
+   "policy/policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b",
+   "policy/policy-1.1.0-corrupt.bin": "81a8be01a915a61c7e9014077dde6f3a63e2ae8ef48fe77a5ba0e9eee27c139e"
+  },
+  "jetson_image_id": "sha256:eeef5301289ebce345e1aabdff061636a9cecc1e8fcfa50ef405e96ef3986d7b",
+  "jetson_binary_sha256": "ae6894cf05995431a57bbb22ee9364005635f98668110a7eb93b3bd33e609590",
+  "jetson_image_source_sha256": "768f8cdcfa93888a1ea86d3828bbb22829ce26fe8439fc7468c71b851c017aee"
+ }
+}

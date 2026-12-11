@@ -1,0 +1,32 @@
+{
+ "base": "policy-1.1.0.bin",
+ "file": "policy-1.1.0-corrupt.bin",
+ "sha256": "81a8be01a915a61c7e9014077dde6f3a63e2ae8ef48fe77a5ba0e9eee27c139e",
+ "note": "identifiers advertised with this table are those of policy 1.1.0",
+ "entries": [
+  {
+   "stream": "c1",
+   "c": 1,
+   "t": 11,
+   "n": 7,
+   "k": 2,
+   "tier": 5,
+   "index": 7157,
+   "bit": 11,
+   "before": 51200,
+   "after": 49152
+  },
+  {
+   "stream": "c3",
+   "c": 3,
+   "t": 12,
+   "n": 3,
+   "k": 0,
+   "tier": 4,
+   "index": 15460,
+   "bit": 14,
+   "before": 33664,
+   "after": 50048
+  }
+ ]
+}

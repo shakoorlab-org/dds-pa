@@ -1,0 +1,1658 @@
+{
+ "seed": 20261208,
+ "trials_per_arm": 30,
+ "segment_s": 3,
+ "tiers": "7,5,4,2",
+ "trials": [
+  {
+   "block": 1,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-001"
+  },
+  {
+   "block": 1,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-001"
+  },
+  {
+   "block": 1,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-001"
+  },
+  {
+   "block": 1,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-001"
+  },
+  {
+   "block": 1,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-001"
+  },
+  {
+   "block": 1,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-001"
+  },
+  {
+   "block": 1,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-001"
+  },
+  {
+   "block": 1,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-001"
+  },
+  {
+   "block": 1,
+   "arm": "identical",
+   "name": "trial-identical-001"
+  },
+  {
+   "block": 1,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-001"
+  },
+  {
+   "block": 1,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-001"
+  },
+  {
+   "block": 2,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-002"
+  },
+  {
+   "block": 2,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-002"
+  },
+  {
+   "block": 2,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-002"
+  },
+  {
+   "block": 2,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-002"
+  },
+  {
+   "block": 2,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-002"
+  },
+  {
+   "block": 2,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-002"
+  },
+  {
+   "block": 2,
+   "arm": "identical",
+   "name": "trial-identical-002"
+  },
+  {
+   "block": 2,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-002"
+  },
+  {
+   "block": 2,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-002"
+  },
+  {
+   "block": 2,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-002"
+  },
+  {
+   "block": 2,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-002"
+  },
+  {
+   "block": 3,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-003"
+  },
+  {
+   "block": 3,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-003"
+  },
+  {
+   "block": 3,
+   "arm": "identical",
+   "name": "trial-identical-003"
+  },
+  {
+   "block": 3,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-003"
+  },
+  {
+   "block": 3,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-003"
+  },
+  {
+   "block": 3,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-003"
+  },
+  {
+   "block": 3,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-003"
+  },
+  {
+   "block": 3,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-003"
+  },
+  {
+   "block": 3,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-003"
+  },
+  {
+   "block": 3,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-003"
+  },
+  {
+   "block": 3,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-003"
+  },
+  {
+   "block": 4,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-004"
+  },
+  {
+   "block": 4,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-004"
+  },
+  {
+   "block": 4,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-004"
+  },
+  {
+   "block": 4,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-004"
+  },
+  {
+   "block": 4,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-004"
+  },
+  {
+   "block": 4,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-004"
+  },
+  {
+   "block": 4,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-004"
+  },
+  {
+   "block": 4,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-004"
+  },
+  {
+   "block": 4,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-004"
+  },
+  {
+   "block": 4,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-004"
+  },
+  {
+   "block": 4,
+   "arm": "identical",
+   "name": "trial-identical-004"
+  },
+  {
+   "block": 5,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-005"
+  },
+  {
+   "block": 5,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-005"
+  },
+  {
+   "block": 5,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-005"
+  },
+  {
+   "block": 5,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-005"
+  },
+  {
+   "block": 5,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-005"
+  },
+  {
+   "block": 5,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-005"
+  },
+  {
+   "block": 5,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-005"
+  },
+  {
+   "block": 5,
+   "arm": "identical",
+   "name": "trial-identical-005"
+  },
+  {
+   "block": 5,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-005"
+  },
+  {
+   "block": 5,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-005"
+  },
+  {
+   "block": 5,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-005"
+  },
+  {
+   "block": 6,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-006"
+  },
+  {
+   "block": 6,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-006"
+  },
+  {
+   "block": 6,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-006"
+  },
+  {
+   "block": 6,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-006"
+  },
+  {
+   "block": 6,
+   "arm": "identical",
+   "name": "trial-identical-006"
+  },
+  {
+   "block": 6,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-006"
+  },
+  {
+   "block": 6,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-006"
+  },
+  {
+   "block": 6,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-006"
+  },
+  {
+   "block": 6,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-006"
+  },
+  {
+   "block": 6,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-006"
+  },
+  {
+   "block": 6,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-006"
+  },
+  {
+   "block": 7,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-007"
+  },
+  {
+   "block": 7,
+   "arm": "identical",
+   "name": "trial-identical-007"
+  },
+  {
+   "block": 7,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-007"
+  },
+  {
+   "block": 7,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-007"
+  },
+  {
+   "block": 7,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-007"
+  },
+  {
+   "block": 7,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-007"
+  },
+  {
+   "block": 7,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-007"
+  },
+  {
+   "block": 7,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-007"
+  },
+  {
+   "block": 7,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-007"
+  },
+  {
+   "block": 7,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-007"
+  },
+  {
+   "block": 7,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-007"
+  },
+  {
+   "block": 8,
+   "arm": "identical",
+   "name": "trial-identical-008"
+  },
+  {
+   "block": 8,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-008"
+  },
+  {
+   "block": 8,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-008"
+  },
+  {
+   "block": 8,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-008"
+  },
+  {
+   "block": 8,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-008"
+  },
+  {
+   "block": 8,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-008"
+  },
+  {
+   "block": 8,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-008"
+  },
+  {
+   "block": 8,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-008"
+  },
+  {
+   "block": 8,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-008"
+  },
+  {
+   "block": 8,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-008"
+  },
+  {
+   "block": 8,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-008"
+  },
+  {
+   "block": 9,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-009"
+  },
+  {
+   "block": 9,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-009"
+  },
+  {
+   "block": 9,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-009"
+  },
+  {
+   "block": 9,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-009"
+  },
+  {
+   "block": 9,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-009"
+  },
+  {
+   "block": 9,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-009"
+  },
+  {
+   "block": 9,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-009"
+  },
+  {
+   "block": 9,
+   "arm": "identical",
+   "name": "trial-identical-009"
+  },
+  {
+   "block": 9,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-009"
+  },
+  {
+   "block": 9,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-009"
+  },
+  {
+   "block": 9,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-009"
+  },
+  {
+   "block": 10,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-010"
+  },
+  {
+   "block": 10,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-010"
+  },
+  {
+   "block": 10,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-010"
+  },
+  {
+   "block": 10,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-010"
+  },
+  {
+   "block": 10,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-010"
+  },
+  {
+   "block": 10,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-010"
+  },
+  {
+   "block": 10,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-010"
+  },
+  {
+   "block": 10,
+   "arm": "identical",
+   "name": "trial-identical-010"
+  },
+  {
+   "block": 10,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-010"
+  },
+  {
+   "block": 10,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-010"
+  },
+  {
+   "block": 10,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-010"
+  },
+  {
+   "block": 11,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-011"
+  },
+  {
+   "block": 11,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-011"
+  },
+  {
+   "block": 11,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-011"
+  },
+  {
+   "block": 11,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-011"
+  },
+  {
+   "block": 11,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-011"
+  },
+  {
+   "block": 11,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-011"
+  },
+  {
+   "block": 11,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-011"
+  },
+  {
+   "block": 11,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-011"
+  },
+  {
+   "block": 11,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-011"
+  },
+  {
+   "block": 11,
+   "arm": "identical",
+   "name": "trial-identical-011"
+  },
+  {
+   "block": 11,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-011"
+  },
+  {
+   "block": 12,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-012"
+  },
+  {
+   "block": 12,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-012"
+  },
+  {
+   "block": 12,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-012"
+  },
+  {
+   "block": 12,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-012"
+  },
+  {
+   "block": 12,
+   "arm": "identical",
+   "name": "trial-identical-012"
+  },
+  {
+   "block": 12,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-012"
+  },
+  {
+   "block": 12,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-012"
+  },
+  {
+   "block": 12,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-012"
+  },
+  {
+   "block": 12,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-012"
+  },
+  {
+   "block": 12,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-012"
+  },
+  {
+   "block": 12,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-012"
+  },
+  {
+   "block": 13,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-013"
+  },
+  {
+   "block": 13,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-013"
+  },
+  {
+   "block": 13,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-013"
+  },
+  {
+   "block": 13,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-013"
+  },
+  {
+   "block": 13,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-013"
+  },
+  {
+   "block": 13,
+   "arm": "identical",
+   "name": "trial-identical-013"
+  },
+  {
+   "block": 13,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-013"
+  },
+  {
+   "block": 13,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-013"
+  },
+  {
+   "block": 13,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-013"
+  },
+  {
+   "block": 13,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-013"
+  },
+  {
+   "block": 13,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-013"
+  },
+  {
+   "block": 14,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-014"
+  },
+  {
+   "block": 14,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-014"
+  },
+  {
+   "block": 14,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-014"
+  },
+  {
+   "block": 14,
+   "arm": "identical",
+   "name": "trial-identical-014"
+  },
+  {
+   "block": 14,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-014"
+  },
+  {
+   "block": 14,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-014"
+  },
+  {
+   "block": 14,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-014"
+  },
+  {
+   "block": 14,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-014"
+  },
+  {
+   "block": 14,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-014"
+  },
+  {
+   "block": 14,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-014"
+  },
+  {
+   "block": 14,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-014"
+  },
+  {
+   "block": 15,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-015"
+  },
+  {
+   "block": 15,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-015"
+  },
+  {
+   "block": 15,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-015"
+  },
+  {
+   "block": 15,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-015"
+  },
+  {
+   "block": 15,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-015"
+  },
+  {
+   "block": 15,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-015"
+  },
+  {
+   "block": 15,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-015"
+  },
+  {
+   "block": 15,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-015"
+  },
+  {
+   "block": 15,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-015"
+  },
+  {
+   "block": 15,
+   "arm": "identical",
+   "name": "trial-identical-015"
+  },
+  {
+   "block": 15,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-015"
+  },
+  {
+   "block": 16,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-016"
+  },
+  {
+   "block": 16,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-016"
+  },
+  {
+   "block": 16,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-016"
+  },
+  {
+   "block": 16,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-016"
+  },
+  {
+   "block": 16,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-016"
+  },
+  {
+   "block": 16,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-016"
+  },
+  {
+   "block": 16,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-016"
+  },
+  {
+   "block": 16,
+   "arm": "identical",
+   "name": "trial-identical-016"
+  },
+  {
+   "block": 16,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-016"
+  },
+  {
+   "block": 16,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-016"
+  },
+  {
+   "block": 16,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-016"
+  },
+  {
+   "block": 17,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-017"
+  },
+  {
+   "block": 17,
+   "arm": "identical",
+   "name": "trial-identical-017"
+  },
+  {
+   "block": 17,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-017"
+  },
+  {
+   "block": 17,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-017"
+  },
+  {
+   "block": 17,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-017"
+  },
+  {
+   "block": 17,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-017"
+  },
+  {
+   "block": 17,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-017"
+  },
+  {
+   "block": 17,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-017"
+  },
+  {
+   "block": 17,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-017"
+  },
+  {
+   "block": 17,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-017"
+  },
+  {
+   "block": 17,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-017"
+  },
+  {
+   "block": 18,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-018"
+  },
+  {
+   "block": 18,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-018"
+  },
+  {
+   "block": 18,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-018"
+  },
+  {
+   "block": 18,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-018"
+  },
+  {
+   "block": 18,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-018"
+  },
+  {
+   "block": 18,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-018"
+  },
+  {
+   "block": 18,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-018"
+  },
+  {
+   "block": 18,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-018"
+  },
+  {
+   "block": 18,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-018"
+  },
+  {
+   "block": 18,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-018"
+  },
+  {
+   "block": 18,
+   "arm": "identical",
+   "name": "trial-identical-018"
+  },
+  {
+   "block": 19,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-019"
+  },
+  {
+   "block": 19,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-019"
+  },
+  {
+   "block": 19,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-019"
+  },
+  {
+   "block": 19,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-019"
+  },
+  {
+   "block": 19,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-019"
+  },
+  {
+   "block": 19,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-019"
+  },
+  {
+   "block": 19,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-019"
+  },
+  {
+   "block": 19,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-019"
+  },
+  {
+   "block": 19,
+   "arm": "identical",
+   "name": "trial-identical-019"
+  },
+  {
+   "block": 19,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-019"
+  },
+  {
+   "block": 19,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-019"
+  },
+  {
+   "block": 20,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-020"
+  },
+  {
+   "block": 20,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-020"
+  },
+  {
+   "block": 20,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-020"
+  },
+  {
+   "block": 20,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-020"
+  },
+  {
+   "block": 20,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-020"
+  },
+  {
+   "block": 20,
+   "arm": "identical",
+   "name": "trial-identical-020"
+  },
+  {
+   "block": 20,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-020"
+  },
+  {
+   "block": 20,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-020"
+  },
+  {
+   "block": 20,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-020"
+  },
+  {
+   "block": 20,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-020"
+  },
+  {
+   "block": 20,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-020"
+  },
+  {
+   "block": 21,
+   "arm": "identical",
+   "name": "trial-identical-021"
+  },
+  {
+   "block": 21,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-021"
+  },
+  {
+   "block": 21,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-021"
+  },
+  {
+   "block": 21,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-021"
+  },
+  {
+   "block": 21,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-021"
+  },
+  {
+   "block": 21,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-021"
+  },
+  {
+   "block": 21,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-021"
+  },
+  {
+   "block": 21,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-021"
+  },
+  {
+   "block": 21,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-021"
+  },
+  {
+   "block": 21,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-021"
+  },
+  {
+   "block": 21,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-021"
+  },
+  {
+   "block": 22,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-022"
+  },
+  {
+   "block": 22,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-022"
+  },
+  {
+   "block": 22,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-022"
+  },
+  {
+   "block": 22,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-022"
+  },
+  {
+   "block": 22,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-022"
+  },
+  {
+   "block": 22,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-022"
+  },
+  {
+   "block": 22,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-022"
+  },
+  {
+   "block": 22,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-022"
+  },
+  {
+   "block": 22,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-022"
+  },
+  {
+   "block": 22,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-022"
+  },
+  {
+   "block": 22,
+   "arm": "identical",
+   "name": "trial-identical-022"
+  },
+  {
+   "block": 23,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-023"
+  },
+  {
+   "block": 23,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-023"
+  },
+  {
+   "block": 23,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-023"
+  },
+  {
+   "block": 23,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-023"
+  },
+  {
+   "block": 23,
+   "arm": "identical",
+   "name": "trial-identical-023"
+  },
+  {
+   "block": 23,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-023"
+  },
+  {
+   "block": 23,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-023"
+  },
+  {
+   "block": 23,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-023"
+  },
+  {
+   "block": 23,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-023"
+  },
+  {
+   "block": 23,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-023"
+  },
+  {
+   "block": 23,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-023"
+  },
+  {
+   "block": 24,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-024"
+  },
+  {
+   "block": 24,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-024"
+  },
+  {
+   "block": 24,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-024"
+  },
+  {
+   "block": 24,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-024"
+  },
+  {
+   "block": 24,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-024"
+  },
+  {
+   "block": 24,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-024"
+  },
+  {
+   "block": 24,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-024"
+  },
+  {
+   "block": 24,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-024"
+  },
+  {
+   "block": 24,
+   "arm": "identical",
+   "name": "trial-identical-024"
+  },
+  {
+   "block": 24,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-024"
+  },
+  {
+   "block": 24,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-024"
+  },
+  {
+   "block": 25,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-025"
+  },
+  {
+   "block": 25,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-025"
+  },
+  {
+   "block": 25,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-025"
+  },
+  {
+   "block": 25,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-025"
+  },
+  {
+   "block": 25,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-025"
+  },
+  {
+   "block": 25,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-025"
+  },
+  {
+   "block": 25,
+   "arm": "identical",
+   "name": "trial-identical-025"
+  },
+  {
+   "block": 25,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-025"
+  },
+  {
+   "block": 25,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-025"
+  },
+  {
+   "block": 25,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-025"
+  },
+  {
+   "block": 25,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-025"
+  },
+  {
+   "block": 26,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-026"
+  },
+  {
+   "block": 26,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-026"
+  },
+  {
+   "block": 26,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-026"
+  },
+  {
+   "block": 26,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-026"
+  },
+  {
+   "block": 26,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-026"
+  },
+  {
+   "block": 26,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-026"
+  },
+  {
+   "block": 26,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-026"
+  },
+  {
+   "block": 26,
+   "arm": "identical",
+   "name": "trial-identical-026"
+  },
+  {
+   "block": 26,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-026"
+  },
+  {
+   "block": 26,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-026"
+  },
+  {
+   "block": 26,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-026"
+  },
+  {
+   "block": 27,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-027"
+  },
+  {
+   "block": 27,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-027"
+  },
+  {
+   "block": 27,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-027"
+  },
+  {
+   "block": 27,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-027"
+  },
+  {
+   "block": 27,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-027"
+  },
+  {
+   "block": 27,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-027"
+  },
+  {
+   "block": 27,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-027"
+  },
+  {
+   "block": 27,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-027"
+  },
+  {
+   "block": 27,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-027"
+  },
+  {
+   "block": 27,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-027"
+  },
+  {
+   "block": 27,
+   "arm": "identical",
+   "name": "trial-identical-027"
+  },
+  {
+   "block": 28,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-028"
+  },
+  {
+   "block": 28,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-028"
+  },
+  {
+   "block": 28,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-028"
+  },
+  {
+   "block": 28,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-028"
+  },
+  {
+   "block": 28,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-028"
+  },
+  {
+   "block": 28,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-028"
+  },
+  {
+   "block": 28,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-028"
+  },
+  {
+   "block": 28,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-028"
+  },
+  {
+   "block": 28,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-028"
+  },
+  {
+   "block": 28,
+   "arm": "identical",
+   "name": "trial-identical-028"
+  },
+  {
+   "block": 28,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-028"
+  },
+  {
+   "block": 29,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-029"
+  },
+  {
+   "block": 29,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-029"
+  },
+  {
+   "block": 29,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-029"
+  },
+  {
+   "block": 29,
+   "arm": "identical",
+   "name": "trial-identical-029"
+  },
+  {
+   "block": 29,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-029"
+  },
+  {
+   "block": 29,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-029"
+  },
+  {
+   "block": 29,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-029"
+  },
+  {
+   "block": 29,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-029"
+  },
+  {
+   "block": 29,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-029"
+  },
+  {
+   "block": 29,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-029"
+  },
+  {
+   "block": 29,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-029"
+  },
+  {
+   "block": 30,
+   "arm": "rollout-none",
+   "name": "trial-rollout-none-030"
+  },
+  {
+   "block": 30,
+   "arm": "rollout-root",
+   "name": "trial-rollout-root-030"
+  },
+  {
+   "block": 30,
+   "arm": "exec-skip-decimation",
+   "name": "trial-exec-skip-decimation-030"
+  },
+  {
+   "block": 30,
+   "arm": "identical",
+   "name": "trial-identical-030"
+  },
+  {
+   "block": 30,
+   "arm": "exec-drop-copies",
+   "name": "trial-exec-drop-copies-030"
+  },
+  {
+   "block": 30,
+   "arm": "exec-wrong-reliability",
+   "name": "trial-exec-wrong-reliability-030"
+  },
+  {
+   "block": 30,
+   "arm": "rollout-userdata",
+   "name": "trial-rollout-userdata-030"
+  },
+  {
+   "block": 30,
+   "arm": "rollout-partition",
+   "name": "trial-rollout-partition-030"
+  },
+  {
+   "block": 30,
+   "arm": "exec-silent-drop",
+   "name": "trial-exec-silent-drop-030"
+  },
+  {
+   "block": 30,
+   "arm": "skew-stale-table",
+   "name": "trial-skew-stale-table-030"
+  },
+  {
+   "block": 30,
+   "arm": "skew-corrupt-entry",
+   "name": "trial-skew-corrupt-entry-030"
+  }
+ ]
+}

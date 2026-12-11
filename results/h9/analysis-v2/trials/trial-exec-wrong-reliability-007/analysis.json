@@ -1,0 +1,124 @@
+{
+ "all_matched_delay_ms": 1217.14321,
+ "analysis_schema": "dds-pa-h9-analysis/v2",
+ "arm": "exec-wrong-reliability",
+ "carried_not_delivered": 0,
+ "checked_samples": 1162,
+ "checks": {
+  "admission": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "audit_fail": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "decimation": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "descriptor": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "omission": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "redundancy": {
+   "detected": 0,
+   "false_alarms": 0,
+   "flagged": 0,
+   "missed": 0,
+   "present": 0
+  },
+  "reliability": {
+   "detected": 930,
+   "false_alarms": 0,
+   "flagged": 930,
+   "missed": 0,
+   "present": 930
+  }
+ },
+ "complete": true,
+ "consistent_samples": 232,
+ "end_record_violation_ids": 0,
+ "false_alarm_total": 0,
+ "match_delay_ms": 311.479103,
+ "matched_endpoints": 8,
+ "missed_total": 0,
+ "operator_events": {
+  "audit_fail": 0,
+  "band_refused": 0,
+  "treatment_violation": 930
+ },
+ "problems": [],
+ "refused_bands": [],
+ "run_id": "h9-03e4772222cf",
+ "streams": {
+  "c0": {
+   "carried": 240,
+   "copies_received": 960,
+   "copies_sent": 960,
+   "delivered": 240,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 55.747052,
+   "gap_ms_p99": 55.66981642,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 240
+  },
+  "c1": {
+   "carried": 240,
+   "copies_received": 420,
+   "copies_sent": 420,
+   "delivered": 240,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 54.943809,
+   "gap_ms_p99": 54.6952899,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 240
+  },
+  "c3": {
+   "carried": 487,
+   "copies_received": 487,
+   "copies_sent": 487,
+   "delivered": 487,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 85.392717,
+   "gap_ms_p99": 83.23819324999998,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 600
+  },
+  "c5": {
+   "carried": 195,
+   "copies_received": 195,
+   "copies_sent": 195,
+   "delivered": 195,
+   "delivery_ratio": 1.0,
+   "gap_ms_max": 400.495529,
+   "gap_ms_p99": 400.01064313,
+   "matched": true,
+   "readers_created": true,
+   "source_samples": 600
+  }
+ },
+ "trial": "trial-exec-wrong-reliability-007"
+}

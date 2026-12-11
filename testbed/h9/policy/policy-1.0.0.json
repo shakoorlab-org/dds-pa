@@ -1,0 +1,30 @@
+{
+  "band_fingerprints_4": [
+    "f6e64d44",
+    "17f88227",
+    "4c529428",
+    "60b59226",
+    "9c7bfe92",
+    "430947f5",
+    "9f3be701",
+    "c58f82e6"
+  ],
+  "band_fingerprints_8": [
+    "f6e64d44205761be",
+    "17f88227740711cd",
+    "4c529428b99acd94",
+    "60b59226a02f4031",
+    "9c7bfe92aeae064a",
+    "430947f513761887",
+    "9f3be70169924c31",
+    "c58f82e66c136596"
+  ],
+  "entries": 32768,
+  "lint": "pass",
+  "pdigest64": "a0b4d0d715d3f599efbc108571dc0244c30e23eccc3ed799fdebfd37029906bff6e64d4417f882274c52942860b592269c7bfe92430947f59f3be701c58f82e6",
+  "policy": "physical-ai-default",
+  "root_v1": "a0b4d0d715d3f599efbc108571dc0244c30e23eccc3ed799fdebfd37029906bf",
+  "root_v2": "9d7dda1bfeb56da10ee863b5fac56e681cf9fedc11d5e3281a29d9da2f6a0210",
+  "table_sha256": "afed67f0b9a7ca3e8989cdfa89e3e8312b0e9b4100b82f6dc65223acbe4fa412",
+  "version": "1.0.0"
+}

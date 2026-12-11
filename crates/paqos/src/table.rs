@@ -127,6 +127,42 @@ impl PolicyTable {
         }
     }
 
+    /// Policy version 1.1.0: version 1.0.0 with one operator change. Bulk
+    /// band C5 keeps one sample in two (downsampling exponent 1 in place of 2)
+    /// on link tiers 5 to 7. Entries with coupling K >= 2 are protected and
+    /// stay unchanged, so only band 5 differs and the table still passes
+    /// P1 to P7 (C4 keeps exponent 0 and C6 keeps exponent 2 on those tiers).
+    pub fn physical_ai_v1_1() -> Self {
+        let mut table = Self::physical_ai_default();
+        let rows_per_band = SEMANTIC_ENTRIES / NUM_BANDS;
+        let start = 5 * rows_per_band * NUM_TIERS;
+        for row in 0..rows_per_band {
+            let coupling = (row & 0x3) as u8;
+            if coupling >= Coupling::ClosesLoop as u8 {
+                continue;
+            }
+            for tier in 5..NUM_TIERS {
+                let idx = start + row * NUM_TIERS + tier;
+                let mut phb = PerHopBehaviour::unpack(table.entries[idx]);
+                if phb.admit == Admit::Admit && phb.downsample == 2 {
+                    phb.downsample = 1;
+                    table.entries[idx] = phb.pack();
+                }
+            }
+        }
+        table.version = "1.1.0".into();
+        table
+    }
+
+    /// Built-in policy by version string ("1.0.0" or "1.1.0").
+    pub fn builtin(version: &str) -> Option<Self> {
+        match version {
+            "1.0.0" => Some(Self::physical_ai_default()),
+            "1.1.0" => Some(Self::physical_ai_v1_1()),
+            _ => None,
+        }
+    }
+
     /// Clone table but weaken band `band` PHBs (for E5 partial-divergence tests).
     pub fn with_band_weakened(&self, band: u8, levels: u8) -> Self {
         let mut entries = self.entries.clone();
@@ -233,6 +269,26 @@ mod tests {
     fn default_table_size() {
         let t = PolicyTable::physical_ai_default();
         assert_eq!(t.as_packed_slice().len(), LUT_ENTRIES);
+    }
+
+    #[test]
+    fn v1_1_differs_from_v1_0_only_in_band_5_and_passes_lint() {
+        let a = PolicyTable::physical_ai_default();
+        let b = PolicyTable::physical_ai_v1_1();
+        for band in 0..8u8 {
+            let same = a.band_slice(band) == b.band_slice(band);
+            assert_eq!(same, band != 5, "band {band}");
+        }
+        let report = crate::properties::verify_table(&b);
+        assert!(report.all_pass(), "{:?}", report.counterexample);
+        // The change is confined to unprotected entries on tiers 5 to 7.
+        let changed = a
+            .band_slice(5)
+            .iter()
+            .zip(b.band_slice(5))
+            .filter(|(x, y)| x != y)
+            .count();
+        assert_eq!(changed, 16 * 8 * 2 * 3);
     }
 
     #[test]

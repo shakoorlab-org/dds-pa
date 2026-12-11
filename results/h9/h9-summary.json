@@ -1,0 +1,1592 @@
+{
+ "schema": "dds-pa-h9-summary/v2",
+ "seed": 20261208,
+ "resamples": 10000,
+ "trials_per_arm": {
+  "identical": 30,
+  "rollout-partition": 30,
+  "rollout-userdata": 30,
+  "rollout-root": 30,
+  "rollout-none": 30,
+  "skew-stale-table": 30,
+  "skew-corrupt-entry": 30,
+  "exec-drop-copies": 30,
+  "exec-wrong-reliability": 30,
+  "exec-skip-decimation": 30,
+  "exec-silent-drop": 30
+ },
+ "discarded_attempts": 0,
+ "analysis_sha256": "38a8f91d1135e26a3d07235a1997b4688f17d774b166d18c899a38ebd93d4988",
+ "arms": {
+  "identical": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.93210701,
+     55.56607485,
+     56.21404617
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.996618940000005,
+     55.795308309999996,
+     56.26095147
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.78764104999999,
+     81.53995187499999,
+     82.30385104999999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 5850,
+    "carried_total": 5850,
+    "delivered_median": 195.0,
+    "gap_ms_p99": [
+     400.511792265,
+     400.238031255,
+     400.772449975
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.61369,
+    310.793451,
+    312.19958399999996
+   ],
+   "all_matched_delay_ms": [
+    1219.2907169999999,
+    1217.135764,
+    1220.5786990000001
+   ],
+   "checked_samples": 34860,
+   "consistent_samples": 34860,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "rollout-partition": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.04682347,
+     54.65429487,
+     55.341135449999996
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.134665690000006,
+     54.898348569999996,
+     55.47135034
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.3967085,
+     81.24917772499998,
+     81.56772204999999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 3600,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "refused_band_sets": [
+    [
+     5
+    ]
+   ],
+   "match_delay_ms": [
+    311.720306,
+    310.6701635,
+    312.334723
+   ],
+   "all_matched_delay_ms": [
+    915.3793284999999,
+    912.8611165,
+    918.0580514999999
+   ],
+   "checked_samples": 29010,
+   "consistent_samples": 29010,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "rollout-userdata": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     54.61268068,
+     54.36358701,
+     54.74332738
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.13495984,
+     54.68090368,
+     55.37323549
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.25342722499998,
+     81.00166297499999,
+     81.63451355
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 3600,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "refused_band_sets": [
+    [
+     5
+    ]
+   ],
+   "match_delay_ms": [
+    311.0240845,
+    310.16792250000003,
+    312.16758200000004
+   ],
+   "all_matched_delay_ms": [
+    914.100275,
+    912.6899555,
+    915.8155750000001
+   ],
+   "checked_samples": 29010,
+   "consistent_samples": 29010,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "rollout-root": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 7200,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 7200,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 14610,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 0.0,
+    "delivered_total": 0,
+    "carried_total": 3600,
+    "delivered_median": 0.0,
+    "gap_ms_p99": [
+     null,
+     null,
+     null
+    ]
+   },
+   "refused_band_sets": [
+    [
+     0,
+     1,
+     3,
+     5
+    ]
+   ],
+   "match_delay_ms": [
+    null,
+    null,
+    null
+   ],
+   "all_matched_delay_ms": [
+    null,
+    null,
+    null
+   ],
+   "checked_samples": 0,
+   "consistent_samples": 0,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "rollout-none": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.59831611,
+     55.4722783,
+     55.91940011
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.69914176,
+     55.38544587,
+     56.03741913
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.76291054999999,
+     81.49728439999998,
+     81.91118037499999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 3600,
+    "carried_total": 3600,
+    "delivered_median": 120.0,
+    "gap_ms_p99": [
+     400.85258809000004,
+     400.56306268000003,
+     400.99688406
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.3753725,
+    311.2097235,
+    312.1957235
+   ],
+   "all_matched_delay_ms": [
+    1219.4206435,
+    1217.0331959999999,
+    1220.553511
+   ],
+   "checked_samples": 32610,
+   "consistent_samples": 30360,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 2250,
+     "flagged": 2250,
+     "detected": 2250,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 2250,
+    "flagged": 2250,
+    "detected": 2250,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "skew-stale-table": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.401026130000005,
+     55.18379552,
+     55.68122759
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.81114044,
+     55.54078845,
+     56.190640040000005
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.47226222500001,
+     81.24856455,
+     81.73846415
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 3600,
+    "carried_total": 3600,
+    "delivered_median": 120.0,
+    "gap_ms_p99": [
+     401.07940294,
+     400.85615709,
+     401.40120778
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.3453305,
+    310.9370805,
+    312.1129185
+   ],
+   "all_matched_delay_ms": [
+    1220.2857,
+    1217.4165805,
+    1221.226463
+   ],
+   "checked_samples": 32610,
+   "consistent_samples": 30360,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 2250,
+     "flagged": 2250,
+     "detected": 2250,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 2250,
+    "flagged": 2250,
+    "detected": 2250,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "skew-corrupt-entry": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     56.196657140000006,
+     55.98464147,
+     56.38899725
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.79039331,
+     55.589587879999996,
+     56.14185194
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     82.19433702499998,
+     81.742164075,
+     82.66562479999999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 5850,
+    "carried_total": 5850,
+    "delivered_median": 195.0,
+    "gap_ms_p99": [
+     400.271685575,
+     400.198294,
+     400.384170245
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.85312450000004,
+    311.0224495,
+    312.234615
+   ],
+   "all_matched_delay_ms": [
+    1220.43221,
+    1216.9914735,
+    1222.2547505
+   ],
+   "checked_samples": 34860,
+   "consistent_samples": 28560,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 6300,
+     "flagged": 6300,
+     "detected": 6300,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 6300,
+    "flagged": 6300,
+    "detected": 6300,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "exec-drop-copies": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.097318560000005,
+     54.80797514,
+     55.29689238
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     54.87150262,
+     54.71348897,
+     55.12494935
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     81.853572675,
+     81.41077047499999,
+     82.15449004999999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 5850,
+    "carried_total": 5850,
+    "delivered_median": 195.0,
+    "gap_ms_p99": [
+     400.14589931,
+     399.98061004499993,
+     400.29003301
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.65801450000004,
+    310.658338,
+    312.813918
+   ],
+   "all_matched_delay_ms": [
+    1218.0853280000001,
+    1215.8054875,
+    1220.6810915
+   ],
+   "checked_samples": 34860,
+   "consistent_samples": 22260,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 12600,
+     "flagged": 12600,
+     "detected": 12600,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 12600,
+    "flagged": 12600,
+    "detected": 12600,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "exec-wrong-reliability": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.30275132,
+     55.13772928,
+     55.66812632999999
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     55.389862539999996,
+     55.16999311000001,
+     55.57732956
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14610,
+    "carried_total": 14610,
+    "delivered_median": 487.0,
+    "gap_ms_p99": [
+     82.88896624999998,
+     82.51138924999998,
+     83.528163525
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 5850,
+    "carried_total": 5850,
+    "delivered_median": 195.0,
+    "gap_ms_p99": [
+     400.25470561,
+     400.095108355,
+     400.619250105
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.48649950000004,
+    310.9259135,
+    312.3265025
+   ],
+   "all_matched_delay_ms": [
+    1218.4689575000002,
+    1216.896364,
+    1221.047239
+   ],
+   "checked_samples": 34860,
+   "consistent_samples": 6960,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 27900,
+     "flagged": 27900,
+     "detected": 27900,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 27900,
+    "flagged": 27900,
+    "detected": 27900,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "exec-skip-decimation": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     56.51325382,
+     56.370741030000005,
+     56.74008481
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 7200,
+    "carried_total": 7200,
+    "delivered_median": 240.0,
+    "gap_ms_p99": [
+     56.48940338,
+     56.31049721,
+     56.69514193
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 18000,
+    "carried_total": 18000,
+    "delivered_median": 600.0,
+    "gap_ms_p99": [
+     26.441554619999998,
+     26.22146438999999,
+     27.020702919999998
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 14400,
+    "carried_total": 14400,
+    "delivered_median": 480.0,
+    "gap_ms_p99": [
+     101.50182217,
+     101.31217487999999,
+     101.58657111
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.222774,
+    310.86614699999996,
+    312.091406
+   ],
+   "all_matched_delay_ms": [
+    1218.4238695,
+    1217.0486295,
+    1221.323885
+   ],
+   "checked_samples": 46800,
+   "consistent_samples": 34860,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 11940,
+     "flagged": 11940,
+     "detected": 11940,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 11940,
+    "flagged": 11940,
+    "detected": 11940,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  },
+  "exec-silent-drop": {
+   "trials": 30,
+   "c0": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 6480,
+    "carried_total": 6480,
+    "delivered_median": 216.0,
+    "gap_ms_p99": [
+     102.72221043999998,
+     102.54623411,
+     103.18921173
+    ]
+   },
+   "c1": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 6480,
+    "carried_total": 6480,
+    "delivered_median": 216.0,
+    "gap_ms_p99": [
+     102.83890164999998,
+     102.63735471999999,
+     103.28658839999997
+    ]
+   },
+   "c3": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 13170,
+    "carried_total": 13170,
+    "delivered_median": 439.0,
+    "gap_ms_p99": [
+     83.806507385,
+     82.717113445,
+     84.26420687999999
+    ]
+   },
+   "c5": {
+    "delivery_ratio_min": 1.0,
+    "delivered_total": 5280,
+    "carried_total": 5280,
+    "delivered_median": 176.0,
+    "gap_ms_p99": [
+     400.88372691,
+     400.72921132,
+     401.41073403999997
+    ]
+   },
+   "refused_band_sets": [
+    []
+   ],
+   "match_delay_ms": [
+    311.7129675,
+    311.099478,
+    312.351454
+   ],
+   "all_matched_delay_ms": [
+    1217.6012465,
+    1216.1816555,
+    1220.552773
+   ],
+   "checked_samples": 31410,
+   "consistent_samples": 28020,
+   "carried_not_delivered": 0,
+   "checks": {
+    "audit_fail": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "reliability": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "decimation": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "redundancy": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "omission": {
+     "present": 3450,
+     "flagged": 3450,
+     "detected": 3450,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "admission": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    },
+    "descriptor": {
+     "present": 0,
+     "flagged": 0,
+     "detected": 0,
+     "missed": 0,
+     "false_alarms": 0
+    }
+   },
+   "report": {
+    "present": 0,
+    "flagged": 0,
+    "detected": 0,
+    "missed": 0,
+    "false_alarms": 0
+   },
+   "treatment": {
+    "present": 3450,
+    "flagged": 3450,
+    "detected": 3450,
+    "missed": 0,
+    "false_alarms": 0
+   }
+  }
+ },
+ "gap_p99_difference_ms_vs_identical": {
+  "rollout-partition/c0": [
+   -0.8852835400000032,
+   -1.4245261900000017,
+   -0.4108639299999979
+  ],
+  "rollout-partition/c1": [
+   -0.8619532499999991,
+   -1.2613382499999943,
+   -0.4343153399999977
+  ],
+  "rollout-userdata/c0": [
+   -1.319426330000006,
+   -1.686733369999999,
+   -0.8965134500000005
+  ],
+  "rollout-userdata/c1": [
+   -0.8616591000000042,
+   -1.41452314,
+   -0.5240642300000005
+  ]
+ },
+ "decision": {
+  "F1_scope_violations": [],
+  "F2_cost_to_agreed_bands": [],
+  "F3_report_missed": 0,
+  "F3_report_false_alarms": 0,
+  "F3_skew_trials_with_refusal": [],
+  "F4_treatment_missed": 0,
+  "F4_treatment_false_alarms": 0,
+  "F4_report_flags_in_execution_arms": 0,
+  "falsified": false
+ },
+ "analysis_correction": {
+  "consistent_samples_v1": 274200,
+  "consistent_samples_v2": 274260,
+  "end_record_violation_ids": 60
+ },
+ "count_audit": {
+  "totals": {
+   "carried_samples": 380700,
+   "copies_sent": 646200,
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 579390,
+   "received_samples": 340890,
+   "received_with_violation": 66630,
+   "received_without_violation": 274260,
+   "records_with_two_kinds_of_violation": 0,
+   "sent_to_a_matched_reader_and_not_received": 0,
+   "source_samples": 554400,
+   "trials": 330,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 300,
+   "violations_at_end_record": 60
+  },
+  "by_kind": {
+   "decimation": {
+    "detected": 11940,
+    "false_alarms": 0,
+    "missed": 0,
+    "present": 11940
+   },
+   "omission": {
+    "detected": 3450,
+    "false_alarms": 0,
+    "missed": 0,
+    "present": 3450
+   },
+   "redundancy": {
+    "detected": 12600,
+    "false_alarms": 0,
+    "missed": 0,
+    "present": 12600
+   },
+   "reliability": {
+    "detected": 27900,
+    "false_alarms": 0,
+    "missed": 0,
+    "present": 27900
+   },
+   "report": {
+    "detected": 10800,
+    "false_alarms": 0,
+    "missed": 0,
+    "present": 10800
+   }
+  },
+  "order": {
+   "arms_per_block": [
+    11
+   ],
+   "blocks": 30,
+   "every_block_is_a_permutation_of_the_arms": true,
+   "executed_order_equals_plan": true,
+   "first_trial_started_utc": "2026-12-08T17:12:57.692083Z",
+   "freeze_precedes_first_trial": true,
+   "last_trial_finished_utc": "2026-12-08T19:00:42.543205Z",
+   "pins_frozen_utc": "2026-12-08T17:12:49.721629Z"
+  },
+  "post_hoc": {
+   "false_alarm_bound": {
+    "method": "exact binomial bound for zero events, 1 - 0.05**(1/n)",
+    "one_sided_95_upper_bound_on_share_of_trials": 0.00993608194445772,
+    "trials_with_false_alarm": 0,
+    "trials_with_traffic": 300
+   },
+   "note": "Not specified by the frozen protocol. Reported in the supplement as post hoc.",
+   "p99_gap_difference_paired_by_block": {
+    "rollout-partition/c0": {
+     "blocks": 30,
+     "ci95_ms": [
+      -1.4272914399999976,
+      -0.5878663800000012
+     ],
+     "largest_p99_gap_ms": 56.0747774,
+     "largest_paired_increase_ms": 0.954108380000001,
+     "median_paired_difference_ms": -1.0546689300000018
+    },
+    "rollout-partition/c1": {
+     "blocks": 30,
+     "ci95_ms": [
+      -1.27544198,
+      -0.5902334799999984
+     ],
+     "largest_p99_gap_ms": 56.415941700000005,
+     "largest_paired_increase_ms": 0.7849759000000063,
+     "median_paired_difference_ms": -0.8068157300000038
+    },
+    "rollout-userdata/c0": {
+     "blocks": 30,
+     "ci95_ms": [
+      -1.7528266900000027,
+      -1.102180999999998
+     ],
+     "largest_p99_gap_ms": 56.01922226,
+     "largest_paired_increase_ms": 0.9858425199999985,
+     "median_paired_difference_ms": -1.3817182999999993
+    },
+    "rollout-userdata/c1": {
+     "blocks": 30,
+     "ci95_ms": [
+      -1.3000385099999967,
+      -0.49166523999999967
+     ],
+     "largest_p99_gap_ms": 56.381260080000004,
+     "largest_paired_increase_ms": 0.32640948000000236,
+     "median_paired_difference_ms": -0.9396629700000005
+    }
+   }
+  }
+ }
+}

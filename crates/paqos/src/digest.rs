@@ -21,6 +21,46 @@ pub struct MerkleDigest {
     pub regions: RegionRoots,
 }
 
+/// Full 32-byte SHA-256 digest of each criticality band, in band order.
+///
+/// `d_b = SHA-256("paqos-band-v1" || u8(b) || entries of band b as LE u16)`.
+/// The 4-byte fingerprints in [`MerkleDigest`] are the first four bytes of
+/// these digests. Longer fingerprints take a longer prefix of the same value.
+pub fn band_digests(table: &PolicyTable) -> [[u8; 32]; NUM_BANDS] {
+    let mut out = [[0u8; 32]; NUM_BANDS];
+    for (b, slot) in out.iter_mut().enumerate() {
+        let mut hasher = Sha256::new();
+        hasher.update(b"paqos-band-v1");
+        hasher.update([b as u8]);
+        for word in table.band_slice(b as u8) {
+            hasher.update(word.to_le_bytes());
+        }
+        slot.copy_from_slice(&hasher.finalize());
+    }
+    out
+}
+
+/// Whole-policy identifier with length-delimited metadata.
+///
+/// `SHA-256("paqos-root-v2" || lp(format) || lp(name) || lp(version) || d_0..d_7)`
+/// where `lp(x)` is a little-endian u16 length followed by the bytes of `x`.
+/// Unlike the v1 root, two different (name, version) pairs can never produce
+/// the same hash input.
+pub fn root_v2(table: &PolicyTable) -> [u8; 32] {
+    let mut hasher = Sha256::new();
+    hasher.update(b"paqos-root-v2");
+    for field in [VERSION, table.name.as_str(), table.version.as_str()] {
+        hasher.update((field.len() as u16).to_le_bytes());
+        hasher.update(field.as_bytes());
+    }
+    for full in &band_digests(table) {
+        hasher.update(full);
+    }
+    let mut out = [0u8; 32];
+    out.copy_from_slice(&hasher.finalize());
+    out
+}
+
 impl MerkleDigest {
     /// Build digest for a policy table.
     pub fn from_table(table: &PolicyTable) -> Self {
@@ -128,6 +168,36 @@ mod tests {
         assert!(agreed[0], "C0 should still match");
         assert!(agreed[1], "C1 should still match");
         assert!(!agreed[5], "C5 should diverge");
+    }
+
+    #[test]
+    fn band_digest_prefix_is_the_wire_fingerprint() {
+        let t = PolicyTable::physical_ai_default();
+        let full = band_digests(&t);
+        let d = MerkleDigest::from_table(&t);
+        for b in 0..NUM_BANDS {
+            assert_eq!(&full[b][..4], &d.regions.regions[b]);
+        }
+    }
+
+    #[test]
+    fn root_v2_separates_name_and_version() {
+        let base = PolicyTable::physical_ai_default();
+        let packed = base.as_packed_slice().to_vec();
+        let a = PolicyTable::from_packed("ab", "c", packed.clone()).unwrap();
+        let b = PolicyTable::from_packed("a", "bc", packed).unwrap();
+        // The v1 root concatenates the two labels and cannot tell these apart.
+        assert_eq!(MerkleDigest::from_table(&a).root, MerkleDigest::from_table(&b).root);
+        assert_ne!(root_v2(&a), root_v2(&b));
+    }
+
+    #[test]
+    fn v1_1_changes_only_the_band_5_digest() {
+        let a = band_digests(&PolicyTable::physical_ai_default());
+        let b = band_digests(&PolicyTable::physical_ai_v1_1());
+        for band in 0..NUM_BANDS {
+            assert_eq!(a[band] == b[band], band != 5, "band {band}");
+        }
     }
 
     #[test]

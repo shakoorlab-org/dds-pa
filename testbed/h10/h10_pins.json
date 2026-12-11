@@ -1,0 +1,48 @@
+{
+ "frozen_utc": "2026-12-11T17:33:05.909661Z",
+ "pins": {
+  "local_source_sha256": {
+   "h10_dds_endpoint.cpp": "47fe7f8d656abab8c020f62bf132e97e2d531e3325016e58378235b4bc21ba72",
+   "CMakeLists.txt": "8f34a27156802f4aaeabdd4c422f0286e48f7725153509755a407889df8417f9",
+   "H9Sample.idl": "c9fdaea881a4bfdeb4475ef9e11f9c23d0e666e6f10569257572b5e2fd8ed938",
+   "H9Sample.cxx": "0c4e92ae9920ec6f14195405b1c28597e6d2dfbf9ec1df71ef8d54821ba7858d",
+   "H9Sample.h": "57ca9c805853cea5a79eb47910b223147c9ccdb723b344c9b15f909d93b28502",
+   "H9SamplePubSubTypes.cxx": "441216d74c6f9a678e638d6319dfa488e3b92cfe4862aadfd6a312f62ad483c2",
+   "H9SamplePubSubTypes.h": "95cb7a80be9395215a8ef47cb15998b9e9b102900bd651b44ee86c5da0ed36c1",
+   "H10Plain.idl": "8fc7a74031d6c53064ca37ae2ad2143539ba9518bd193d0fc4fcfb13237e6bd6",
+   "H10Plain.cxx": "c1e092d4563256ae7a1e30231835e6b492ad04982aa4c5e34d141e80698dd824",
+   "H10Plain.h": "0ba555e95b2f5a8fa47cb7156a90c6f439623e57eeae3f7a681fc320b3f8d4c3",
+   "H10PlainPubSubTypes.cxx": "6f87625351afb9bad9fc3a2a77a041dcd4fa2e156b7db306e93d19bc97c36ee3",
+   "H10PlainPubSubTypes.h": "9993119b8e7ea52995e3c41a21638c273e015e38ccc867eb6d4ea822ec485800"
+  },
+  "local_table_sha256": {
+   "policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b"
+  },
+  "ts7970": {
+   "src/build/h10_endpoint_ddspa": "c7c7dc7704b0206f8d7e9ae48c4099e7aac8e8287ba427c9cee94da9ab6b4433",
+   "src/build/h10_endpoint_plain": "0246cb0a19f995855c707ef95e6101d693a8bf0221f39440b9d9957ca4c40e52",
+   "src/h10_dds_endpoint.cpp": "47fe7f8d656abab8c020f62bf132e97e2d531e3325016e58378235b4bc21ba72",
+   "src/CMakeLists.txt": "8f34a27156802f4aaeabdd4c422f0286e48f7725153509755a407889df8417f9",
+   "src/H9Sample.idl": "c9fdaea881a4bfdeb4475ef9e11f9c23d0e666e6f10569257572b5e2fd8ed938",
+   "src/H9Sample.cxx": "0c4e92ae9920ec6f14195405b1c28597e6d2dfbf9ec1df71ef8d54821ba7858d",
+   "src/H9Sample.h": "57ca9c805853cea5a79eb47910b223147c9ccdb723b344c9b15f909d93b28502",
+   "src/H9SamplePubSubTypes.cxx": "441216d74c6f9a678e638d6319dfa488e3b92cfe4862aadfd6a312f62ad483c2",
+   "src/H9SamplePubSubTypes.h": "95cb7a80be9395215a8ef47cb15998b9e9b102900bd651b44ee86c5da0ed36c1",
+   "src/H10Plain.idl": "8fc7a74031d6c53064ca37ae2ad2143539ba9518bd193d0fc4fcfb13237e6bd6",
+   "src/H10Plain.cxx": "c1e092d4563256ae7a1e30231835e6b492ad04982aa4c5e34d141e80698dd824",
+   "src/H10Plain.h": "0ba555e95b2f5a8fa47cb7156a90c6f439623e57eeae3f7a681fc320b3f8d4c3",
+   "src/H10PlainPubSubTypes.cxx": "6f87625351afb9bad9fc3a2a77a041dcd4fa2e156b7db306e93d19bc97c36ee3",
+   "src/H10PlainPubSubTypes.h": "9993119b8e7ea52995e3c41a21638c273e015e38ccc867eb6d4ea822ec485800",
+   "/home/user/ddspa-h9/policy/policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b"
+  },
+  "jetson": {
+   "/home/iot/dds-field/h9/policy/policy-1.1.0.bin": "3549770eda936ab6850267143815bc2bdb26d2f483a535fd6b1d4fd28443909b"
+  },
+  "jetson_image_id": "sha256:6221c8f23ce5dd28535a4bb7ccb47180238f656e0f4516b46f77121de04d27da",
+  "jetson_binary_sha256": {
+   "ddspa": "e31357032e964872c61730859c2c334e1e39b7faa92bf8209092457967f69f8f",
+   "plain": "e925aa03e443b8effdcda530c35c9c759936888a77f25bcc94015e5502c8850a"
+  },
+  "jetson_image_source_sha256": "47fe7f8d656abab8c020f62bf132e97e2d531e3325016e58378235b4bc21ba72"
+ }
+}

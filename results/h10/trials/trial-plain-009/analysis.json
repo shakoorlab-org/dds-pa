@@ -1,0 +1,27 @@
+{
+ "arm": "plain",
+ "block": 9,
+ "check_flags_and_events": 0,
+ "complete": true,
+ "copies": 2062,
+ "metrics": {
+  "consumer_cpu_ms": 2084.0,
+  "consumer_maxrss_kb": 42524,
+  "consumer_system_ms": 1180.0,
+  "consumer_user_ms": 904.0,
+  "jetson_rx_bytes": 2279064,
+  "jetson_rx_packets": 3456,
+  "jetson_tx_bytes": 76124,
+  "jetson_tx_packets": 404,
+  "publisher_cpu_ms": 2998.502,
+  "publisher_maxrss_kb": 98544,
+  "publisher_system_ms": 2708.998,
+  "publisher_user_ms": 289.504,
+  "rx_bytes": 73128,
+  "rx_packets": 394,
+  "tx_bytes": 2279280,
+  "tx_packets": 3460
+ },
+ "problems": [],
+ "trial": "trial-plain-009"
+}

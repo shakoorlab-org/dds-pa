@@ -1,0 +1,27 @@
+{
+ "arm": "ddspa",
+ "block": 15,
+ "check_flags_and_events": 0,
+ "complete": true,
+ "copies": 2062,
+ "metrics": {
+  "consumer_cpu_ms": 2276.0,
+  "consumer_maxrss_kb": 42832,
+  "consumer_system_ms": 1132.0,
+  "consumer_user_ms": 1144.0,
+  "jetson_rx_bytes": 2305002,
+  "jetson_rx_packets": 3463,
+  "jetson_tx_bytes": 76378,
+  "jetson_tx_packets": 407,
+  "publisher_cpu_ms": 3017.083,
+  "publisher_maxrss_kb": 98372,
+  "publisher_system_ms": 2759.001,
+  "publisher_user_ms": 258.082,
+  "rx_bytes": 73418,
+  "rx_packets": 397,
+  "tx_bytes": 2305182,
+  "tx_packets": 3467
+ },
+ "problems": [],
+ "trial": "trial-ddspa-015"
+}

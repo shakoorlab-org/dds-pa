@@ -1,0 +1,1406 @@
+{
+ "by_kind": {
+  "decimation": {
+   "detected": 11940,
+   "false_alarms": 0,
+   "missed": 0,
+   "present": 11940
+  },
+  "omission": {
+   "detected": 3450,
+   "false_alarms": 0,
+   "missed": 0,
+   "present": 3450
+  },
+  "redundancy": {
+   "detected": 12600,
+   "false_alarms": 0,
+   "missed": 0,
+   "present": 12600
+  },
+  "reliability": {
+   "detected": 27900,
+   "false_alarms": 0,
+   "missed": 0,
+   "present": 27900
+  },
+  "report": {
+   "detected": 10800,
+   "false_alarms": 0,
+   "missed": 0,
+   "present": 10800
+  }
+ },
+ "c0_gaps_per_trial": {
+  "exec-drop-copies": [
+   239
+  ],
+  "exec-silent-drop": [
+   215
+  ],
+  "exec-skip-decimation": [
+   239
+  ],
+  "exec-wrong-reliability": [
+   239
+  ],
+  "identical": [
+   239
+  ],
+  "rollout-none": [
+   239
+  ],
+  "rollout-partition": [
+   239
+  ],
+  "rollout-userdata": [
+   239
+  ],
+  "skew-corrupt-entry": [
+   239
+  ],
+  "skew-stale-table": [
+   239
+  ]
+ },
+ "inputs": "manifest.json, publisher.jsonl and consumer.jsonl of every trial in dds-qa/testbed/results/h9/trials, the three tables, the trial plan and the pins",
+ "omission_flags_by_place": {
+  "end": 60,
+  "sample": 3390
+ },
+ "order": {
+  "arms_per_block": [
+   11
+  ],
+  "blocks": 30,
+  "every_block_is_a_permutation_of_the_arms": true,
+  "executed_order_equals_plan": true,
+  "first_trial_started_utc": "2026-12-08T17:12:57.692083Z",
+  "freeze_precedes_first_trial": true,
+  "last_trial_finished_utc": "2026-12-08T19:00:42.543205Z",
+  "pins_frozen_utc": "2026-12-08T17:12:49.721629Z"
+ },
+ "per_arm": {
+  "exec-drop-copies": {
+   "carried_samples": 34860,
+   "copies_sent": 34860,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 34860,
+   "received_samples": 34860,
+   "received_with_violation": 12600,
+   "received_without_violation": 22260,
+   "records_with_two_kinds_of_violation": 0,
+   "redundancy_detected": 12600,
+   "redundancy_present": 12600,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "exec-silent-drop": {
+   "carried_samples": 31410,
+   "copies_sent": 55710,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "omission_detected": 3450,
+   "omission_present": 3450,
+   "received_copies": 55710,
+   "received_samples": 31410,
+   "received_with_violation": 3390,
+   "received_without_violation": 28020,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 60
+  },
+  "exec-skip-decimation": {
+   "carried_samples": 46800,
+   "copies_sent": 73800,
+   "decimation_detected": 11940,
+   "decimation_present": 11940,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 73800,
+   "received_samples": 46800,
+   "received_with_violation": 11940,
+   "received_without_violation": 34860,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "exec-wrong-reliability": {
+   "carried_samples": 34860,
+   "copies_sent": 61860,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 61860,
+   "received_samples": 34860,
+   "received_with_violation": 27900,
+   "received_without_violation": 6960,
+   "records_with_two_kinds_of_violation": 0,
+   "reliability_detected": 27900,
+   "reliability_present": 27900,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "identical": {
+   "carried_samples": 34860,
+   "copies_sent": 61860,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 61860,
+   "received_samples": 34860,
+   "received_with_violation": 0,
+   "received_without_violation": 34860,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "rollout-none": {
+   "carried_samples": 32610,
+   "copies_sent": 59610,
+   "faulty_entries_used": [
+    24325,
+    24327,
+    24421,
+    24423
+   ],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 59610,
+   "received_samples": 32610,
+   "received_with_violation": 2250,
+   "received_without_violation": 30360,
+   "records_with_two_kinds_of_violation": 0,
+   "report_detected": 2250,
+   "report_present": 2250,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "rollout-partition": {
+   "carried_samples": 32610,
+   "copies_sent": 59610,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 56010,
+   "received_samples": 29010,
+   "received_with_violation": 0,
+   "received_without_violation": 29010,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 12,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "rollout-root": {
+   "carried_samples": 32610,
+   "copies_sent": 59610,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 0,
+   "received_samples": 0,
+   "received_with_violation": 0,
+   "received_without_violation": 0,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 0,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 0,
+   "violations_at_end_record": 0
+  },
+  "rollout-userdata": {
+   "carried_samples": 32610,
+   "copies_sent": 59610,
+   "faulty_entries_used": [],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 56010,
+   "received_samples": 29010,
+   "received_with_violation": 0,
+   "received_without_violation": 29010,
+   "records_with_two_kinds_of_violation": 0,
+   "source_samples": 50400,
+   "table_entries_used": 12,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "skew-corrupt-entry": {
+   "carried_samples": 34860,
+   "copies_sent": 60060,
+   "faulty_entries_used": [
+    7157,
+    15460
+   ],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 60060,
+   "received_samples": 34860,
+   "received_with_violation": 6300,
+   "received_without_violation": 28560,
+   "records_with_two_kinds_of_violation": 0,
+   "report_detected": 6300,
+   "report_present": 6300,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  },
+  "skew-stale-table": {
+   "carried_samples": 32610,
+   "copies_sent": 59610,
+   "faulty_entries_used": [
+    24325,
+    24327,
+    24421,
+    24423
+   ],
+   "flags_on_received_without_violation": 0,
+   "flags_without_violation": 0,
+   "received_copies": 59610,
+   "received_samples": 32610,
+   "received_with_violation": 2250,
+   "received_without_violation": 30360,
+   "records_with_two_kinds_of_violation": 0,
+   "report_detected": 2250,
+   "report_present": 2250,
+   "source_samples": 50400,
+   "table_entries_used": 19,
+   "trials": 30,
+   "trials_with_false_alarm": 0,
+   "trials_with_miss": 0,
+   "trials_with_traffic": 30,
+   "violations_at_end_record": 0
+  }
+ },
+ "post_hoc": {
+  "false_alarm_bound": {
+   "method": "exact binomial bound for zero events, 1 - 0.05**(1/n)",
+   "one_sided_95_upper_bound_on_share_of_trials": 0.00993608194445772,
+   "trials_with_false_alarm": 0,
+   "trials_with_traffic": 300
+  },
+  "note": "Not specified by the frozen protocol. Reported in the supplement as post hoc.",
+  "p99_gap_difference_paired_by_block": {
+   "rollout-partition/c0": {
+    "blocks": 30,
+    "ci95_ms": [
+     -1.4272914399999976,
+     -0.5878663800000012
+    ],
+    "largest_p99_gap_ms": 56.0747774,
+    "largest_paired_increase_ms": 0.954108380000001,
+    "median_paired_difference_ms": -1.0546689300000018
+   },
+   "rollout-partition/c1": {
+    "blocks": 30,
+    "ci95_ms": [
+     -1.27544198,
+     -0.5902334799999984
+    ],
+    "largest_p99_gap_ms": 56.415941700000005,
+    "largest_paired_increase_ms": 0.7849759000000063,
+    "median_paired_difference_ms": -0.8068157300000038
+   },
+   "rollout-userdata/c0": {
+    "blocks": 30,
+    "ci95_ms": [
+     -1.7528266900000027,
+     -1.102180999999998
+    ],
+    "largest_p99_gap_ms": 56.01922226,
+    "largest_paired_increase_ms": 0.9858425199999985,
+    "median_paired_difference_ms": -1.3817182999999993
+   },
+   "rollout-userdata/c1": {
+    "blocks": 30,
+    "ci95_ms": [
+     -1.3000385099999967,
+     -0.49166523999999967
+    ],
+    "largest_p99_gap_ms": 56.381260080000004,
+    "largest_paired_increase_ms": 0.32640948000000236,
+    "median_paired_difference_ms": -0.9396629700000005
+   }
+  }
+ },
+ "publisher_acknowledgment_waits": {
+  "acknowledged": 1320,
+  "timed_out": 0
+ },
+ "reliability_source_of_receipt_records": {
+  "discovery": 579390
+ },
+ "schema": "dds-pa-h9-count-audit/v1",
+ "shares_no_code_with": [
+  "dds-qa/testbed/h9/analyze_h9.py",
+  "scripts/analyze_h9_v2.py"
+ ],
+ "totals": {
+  "carried_samples": 380700,
+  "copies_sent": 646200,
+  "flags_on_received_without_violation": 0,
+  "flags_without_violation": 0,
+  "received_copies": 579390,
+  "received_samples": 340890,
+  "received_with_violation": 66630,
+  "received_without_violation": 274260,
+  "records_with_two_kinds_of_violation": 0,
+  "sent_to_a_matched_reader_and_not_received": 0,
+  "source_samples": 554400,
+  "trials": 330,
+  "trials_with_false_alarm": 0,
+  "trials_with_miss": 0,
+  "trials_with_traffic": 300,
+  "violations_at_end_record": 60
+ },
+ "treatment_by_stream_and_tier": {
+  "identical": {
+   "cells": [
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 300.0,
+     "copies_range": [
+      300,
+      300
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 240.0,
+     "copies_range": [
+      240,
+      240
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 240.0,
+     "copies_range": [
+      240,
+      240
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 180.0,
+     "copies_range": [
+      180,
+      180
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 60.0,
+     "copies_range": [
+      60,
+      60
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 150.0,
+     "reliable_range": [
+      150,
+      150
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 150.0,
+     "reliable_range": [
+      150,
+      150
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 37.0,
+     "carried_range": [
+      37,
+      37
+     ],
+     "copies": 37.0,
+     "copies_range": [
+      37,
+      37
+     ],
+     "received": 37.0,
+     "received_range": [
+      37,
+      37
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 75.0,
+     "carried_range": [
+      75,
+      75
+     ],
+     "copies": 75.0,
+     "copies_range": [
+      75,
+      75
+     ],
+     "received": 75.0,
+     "received_range": [
+      75,
+      75
+     ],
+     "reliable": 75.0,
+     "reliable_range": [
+      75,
+      75
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 75.0,
+     "carried_range": [
+      75,
+      75
+     ],
+     "copies": 75.0,
+     "copies_range": [
+      75,
+      75
+     ],
+     "received": 75.0,
+     "received_range": [
+      75,
+      75
+     ],
+     "reliable": 75.0,
+     "reliable_range": [
+      75,
+      75
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 38.0,
+     "carried_range": [
+      38,
+      38
+     ],
+     "copies": 38.0,
+     "copies_range": [
+      38,
+      38
+     ],
+     "received": 38.0,
+     "received_range": [
+      38,
+      38
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 7.0,
+     "carried_range": [
+      7,
+      7
+     ],
+     "copies": 7.0,
+     "copies_range": [
+      7,
+      7
+     ],
+     "received": 7.0,
+     "received_range": [
+      7,
+      7
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 2,
+     "trials": 30
+    }
+   ],
+   "publisher_policy": "1.1.0"
+  },
+  "rollout-none": {
+   "cells": [
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 300.0,
+     "copies_range": [
+      300,
+      300
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 240.0,
+     "copies_range": [
+      240,
+      240
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 240.0,
+     "copies_range": [
+      240,
+      240
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 180.0,
+     "copies_range": [
+      180,
+      180
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c0",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 120.0,
+     "copies_range": [
+      120,
+      120
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 60.0,
+     "carried_range": [
+      60,
+      60
+     ],
+     "copies": 60.0,
+     "copies_range": [
+      60,
+      60
+     ],
+     "received": 60.0,
+     "received_range": [
+      60,
+      60
+     ],
+     "reliable": 60.0,
+     "reliable_range": [
+      60,
+      60
+     ],
+     "segment_s": 3,
+     "source": 60.0,
+     "source_range": [
+      60,
+      60
+     ],
+     "stream": "c1",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 150.0,
+     "reliable_range": [
+      150,
+      150
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 150.0,
+     "reliable_range": [
+      150,
+      150
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 150.0,
+     "carried_range": [
+      150,
+      150
+     ],
+     "copies": 150.0,
+     "copies_range": [
+      150,
+      150
+     ],
+     "received": 150.0,
+     "received_range": [
+      150,
+      150
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 37.0,
+     "carried_range": [
+      37,
+      37
+     ],
+     "copies": 37.0,
+     "copies_range": [
+      37,
+      37
+     ],
+     "received": 37.0,
+     "received_range": [
+      37,
+      37
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c3",
+     "tier": 2,
+     "trials": 30
+    },
+    {
+     "carried": 38.0,
+     "carried_range": [
+      38,
+      38
+     ],
+     "copies": 38.0,
+     "copies_range": [
+      38,
+      38
+     ],
+     "received": 38.0,
+     "received_range": [
+      38,
+      38
+     ],
+     "reliable": 38.0,
+     "reliable_range": [
+      38,
+      38
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 7,
+     "trials": 30
+    },
+    {
+     "carried": 37.0,
+     "carried_range": [
+      37,
+      37
+     ],
+     "copies": 37.0,
+     "copies_range": [
+      37,
+      37
+     ],
+     "received": 37.0,
+     "received_range": [
+      37,
+      37
+     ],
+     "reliable": 37.0,
+     "reliable_range": [
+      37,
+      37
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 5,
+     "trials": 30
+    },
+    {
+     "carried": 38.0,
+     "carried_range": [
+      38,
+      38
+     ],
+     "copies": 38.0,
+     "copies_range": [
+      38,
+      38
+     ],
+     "received": 38.0,
+     "received_range": [
+      38,
+      38
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 4,
+     "trials": 30
+    },
+    {
+     "carried": 7.0,
+     "carried_range": [
+      7,
+      7
+     ],
+     "copies": 7.0,
+     "copies_range": [
+      7,
+      7
+     ],
+     "received": 7.0,
+     "received_range": [
+      7,
+      7
+     ],
+     "reliable": 0.0,
+     "reliable_range": [
+      0,
+      0
+     ],
+     "segment_s": 3,
+     "source": 150.0,
+     "source_range": [
+      150,
+      150
+     ],
+     "stream": "c5",
+     "tier": 2,
+     "trials": 30
+    }
+   ],
+   "publisher_policy": "1.0.0"
+  }
+ }
+}

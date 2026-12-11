@@ -1,0 +1,73 @@
+2026-12-11T17:34:16.530925Z campaign start: 60 of 60 planned trials pending
+2026-12-11T17:34:18.947271Z pins verified, image sha256:6221c8f23ce5
+2026-12-11T17:40:04.445128Z DISCARDED trial-ddspa-001 attempt 1: publisher exit None; summary line missing; publisher: resource line missing
+2026-12-11T17:40:29.065344Z trial-ddspa-001 complete=True tx=2305182 rx=77558 pub_cpu=2988ms con_cpu=2344ms pub_rss=98392kB con_rss=40776kB flags=0 
+2026-12-11T17:40:29.065419Z STOP_CAMPAIGN found, stopping before trial-plain-001
+2026-12-11T17:40:29.282052Z campaign pass finished: 1 of 60 trials complete
+2026-12-11T17:40:54.808998Z campaign start: 59 of 60 planned trials pending
+2026-12-11T17:40:56.566204Z pins verified, image sha256:6221c8f23ce5
+2026-12-11T17:41:16.193109Z trial-plain-001 complete=True tx=2279360 rx=77396 pub_cpu=2991ms con_cpu=2080ms pub_rss=98692kB con_rss=40500kB flags=0 
+2026-12-11T17:46:18.402306Z DISCARDED trial-plain-002 attempt 1: publisher exit None; summary line missing; publisher: resource line missing
+2026-12-11T17:46:42.874131Z trial-plain-002 complete=True tx=2279194 rx=77226 pub_cpu=3025ms con_cpu=2048ms pub_rss=98588kB con_rss=40500kB flags=0 
+2026-12-11T17:54:42.195532Z trial-ddspa-002 complete=True tx=2305140 rx=77498 pub_cpu=2970ms con_cpu=2324ms pub_rss=98236kB con_rss=42720kB flags=0 
+2026-12-11T17:54:42.195608Z STOP_CAMPAIGN found, stopping before trial-plain-003
+2026-12-11T17:54:42.483570Z campaign pass finished: 4 of 60 trials complete
+2026-12-11T18:02:49.570926Z campaign start: 56 of 60 planned trials pending
+2026-12-11T18:02:57.552077Z pins verified, image sha256:6221c8f23ce5
+2026-12-11T18:03:25.083677Z trial-plain-003 complete=True tx=2279194 rx=73086 pub_cpu=2913ms con_cpu=2052ms pub_rss=98668kB con_rss=40500kB flags=0 
+2026-12-11T18:03:50.638158Z trial-ddspa-003 complete=True tx=2305182 rx=73414 pub_cpu=2967ms con_cpu=2232ms pub_rss=98232kB con_rss=40780kB flags=0 
+2026-12-11T18:04:17.006058Z trial-ddspa-004 complete=True tx=2305352 rx=73580 pub_cpu=2963ms con_cpu=2296ms pub_rss=98444kB con_rss=40788kB flags=0 
+2026-12-11T18:04:45.262493Z trial-plain-004 complete=True tx=2279194 rx=73086 pub_cpu=2964ms con_cpu=2048ms pub_rss=98604kB con_rss=40292kB flags=0 
+2026-12-11T18:05:10.747608Z trial-ddspa-005 complete=True tx=2305140 rx=73358 pub_cpu=2984ms con_cpu=2252ms pub_rss=98376kB con_rss=40784kB flags=0 
+2026-12-11T18:05:36.418409Z trial-plain-005 complete=True tx=2279194 rx=73086 pub_cpu=2969ms con_cpu=2052ms pub_rss=98600kB con_rss=40492kB flags=0 
+2026-12-11T18:06:02.173385Z trial-ddspa-006 complete=True tx=2305140 rx=73358 pub_cpu=3000ms con_cpu=2280ms pub_rss=98376kB con_rss=42724kB flags=0 
+2026-12-11T18:06:27.698062Z trial-plain-006 complete=True tx=2279194 rx=73086 pub_cpu=2974ms con_cpu=2076ms pub_rss=98436kB con_rss=40496kB flags=0 
+2026-12-11T18:06:53.299281Z trial-ddspa-007 complete=True tx=2305140 rx=73354 pub_cpu=2947ms con_cpu=2324ms pub_rss=98440kB con_rss=40748kB flags=0 
+2026-12-11T18:07:18.777707Z trial-plain-007 complete=True tx=2279364 rx=73248 pub_cpu=2992ms con_cpu=2056ms pub_rss=98636kB con_rss=40496kB flags=0 
+2026-12-11T18:07:44.052345Z trial-plain-008 complete=True tx=2279152 rx=73026 pub_cpu=3037ms con_cpu=2080ms pub_rss=98404kB con_rss=40480kB flags=0 
+2026-12-11T18:08:10.251351Z trial-ddspa-008 complete=True tx=2305182 rx=73418 pub_cpu=3003ms con_cpu=2268ms pub_rss=98212kB con_rss=40780kB flags=0 
+2026-12-11T18:08:35.703128Z trial-plain-009 complete=True tx=2279280 rx=73128 pub_cpu=2999ms con_cpu=2084ms pub_rss=98544kB con_rss=42524kB flags=0 
+2026-12-11T18:09:00.985180Z trial-ddspa-009 complete=True tx=2305182 rx=73418 pub_cpu=3020ms con_cpu=2324ms pub_rss=98308kB con_rss=40772kB flags=0 
+2026-12-11T18:09:26.491771Z trial-ddspa-010 complete=True tx=2305098 rx=73294 pub_cpu=2962ms con_cpu=2332ms pub_rss=98400kB con_rss=40784kB flags=0 
+2026-12-11T18:09:51.673454Z trial-plain-010 complete=True tx=2279194 rx=73082 pub_cpu=3014ms con_cpu=2012ms pub_rss=98568kB con_rss=42536kB flags=0 
+2026-12-11T18:10:17.289392Z trial-plain-011 complete=True tx=2279110 rx=72966 pub_cpu=3011ms con_cpu=2008ms pub_rss=98404kB con_rss=40496kB flags=0 
+2026-12-11T18:10:43.069494Z trial-ddspa-011 complete=True tx=2305140 rx=73354 pub_cpu=3027ms con_cpu=2384ms pub_rss=98208kB con_rss=42820kB flags=0 
+2026-12-11T18:11:08.701038Z trial-ddspa-012 complete=True tx=2305182 rx=73418 pub_cpu=3021ms con_cpu=2232ms pub_rss=98396kB con_rss=40784kB flags=0 
+2026-12-11T18:11:34.461790Z trial-plain-012 complete=True tx=2279152 rx=73026 pub_cpu=3006ms con_cpu=2020ms pub_rss=98428kB con_rss=43296kB flags=0 
+2026-12-11T18:12:02.396100Z trial-plain-013 complete=True tx=2279194 rx=73086 pub_cpu=2980ms con_cpu=2064ms pub_rss=98584kB con_rss=40500kB flags=0 
+2026-12-11T18:12:28.106546Z trial-ddspa-013 complete=True tx=2305182 rx=73418 pub_cpu=2989ms con_cpu=2296ms pub_rss=98212kB con_rss=40776kB flags=0 
+2026-12-11T18:12:55.593754Z trial-ddspa-014 complete=True tx=2305140 rx=73358 pub_cpu=3038ms con_cpu=2324ms pub_rss=98428kB con_rss=42808kB flags=0 
+2026-12-11T18:13:20.935515Z trial-plain-014 complete=True tx=2279152 rx=73026 pub_cpu=2929ms con_cpu=2056ms pub_rss=98440kB con_rss=42544kB flags=0 
+2026-12-11T18:13:46.499501Z trial-plain-015 complete=True tx=2279152 rx=73026 pub_cpu=2936ms con_cpu=2060ms pub_rss=98548kB con_rss=40500kB flags=0 
+2026-12-11T18:14:11.661970Z trial-ddspa-015 complete=True tx=2305182 rx=73418 pub_cpu=3017ms con_cpu=2276ms pub_rss=98372kB con_rss=42832kB flags=0 
+2026-12-11T18:14:37.780596Z trial-ddspa-016 complete=True tx=2305140 rx=73358 pub_cpu=3015ms con_cpu=2296ms pub_rss=98352kB con_rss=40780kB flags=0 
+2026-12-11T18:15:03.468220Z trial-plain-016 complete=True tx=2279194 rx=73086 pub_cpu=2988ms con_cpu=2048ms pub_rss=98584kB con_rss=40488kB flags=0 
+2026-12-11T18:15:29.415080Z trial-ddspa-017 complete=True tx=2305098 rx=73298 pub_cpu=3005ms con_cpu=2332ms pub_rss=98244kB con_rss=42828kB flags=0 
+2026-12-11T18:15:55.278849Z trial-plain-017 complete=True tx=2279152 rx=73026 pub_cpu=2984ms con_cpu=2068ms pub_rss=98548kB con_rss=40500kB flags=0 
+2026-12-11T18:16:21.537537Z trial-plain-018 complete=True tx=2279110 rx=72962 pub_cpu=3040ms con_cpu=2060ms pub_rss=98632kB con_rss=40288kB flags=0 
+2026-12-11T18:16:47.531721Z trial-ddspa-018 complete=True tx=2305140 rx=73358 pub_cpu=3005ms con_cpu=2308ms pub_rss=98236kB con_rss=42828kB flags=0 
+2026-12-11T18:17:15.767520Z trial-plain-019 complete=True tx=2279110 rx=72966 pub_cpu=2957ms con_cpu=2008ms pub_rss=98428kB con_rss=40296kB flags=0 
+2026-12-11T18:17:41.542547Z trial-ddspa-019 complete=True tx=2305182 rx=73418 pub_cpu=3014ms con_cpu=2304ms pub_rss=98352kB con_rss=40664kB flags=0 
+2026-12-11T18:18:07.548057Z trial-ddspa-020 complete=True tx=2305140 rx=73358 pub_cpu=3012ms con_cpu=2216ms pub_rss=98392kB con_rss=42816kB flags=0 
+2026-12-11T18:18:32.973224Z trial-plain-020 complete=True tx=2279194 rx=73086 pub_cpu=2951ms con_cpu=2052ms pub_rss=98508kB con_rss=40496kB flags=0 
+2026-12-11T18:18:58.181383Z trial-ddspa-021 complete=True tx=2305140 rx=73354 pub_cpu=2990ms con_cpu=2364ms pub_rss=98236kB con_rss=40776kB flags=0 
+2026-12-11T18:19:23.635020Z trial-plain-021 complete=True tx=2279152 rx=73026 pub_cpu=3008ms con_cpu=2072ms pub_rss=98568kB con_rss=42544kB flags=0 
+2026-12-11T18:19:49.941656Z trial-ddspa-022 complete=True tx=2305140 rx=73358 pub_cpu=2971ms con_cpu=2304ms pub_rss=98504kB con_rss=40680kB flags=0 
+2026-12-11T18:20:15.577687Z trial-plain-022 complete=True tx=2279152 rx=73026 pub_cpu=3007ms con_cpu=2044ms pub_rss=98508kB con_rss=40500kB flags=0 
+2026-12-11T18:20:41.158042Z trial-ddspa-023 complete=True tx=2305098 rx=73402 pub_cpu=2954ms con_cpu=2320ms pub_rss=98440kB con_rss=40788kB flags=0 
+2026-12-11T18:21:06.857288Z trial-plain-023 complete=True tx=2279152 rx=73026 pub_cpu=3009ms con_cpu=2032ms pub_rss=98636kB con_rss=42528kB flags=0 
+2026-12-11T18:21:35.232949Z trial-plain-024 complete=True tx=2279152 rx=73026 pub_cpu=2982ms con_cpu=2024ms pub_rss=98508kB con_rss=40492kB flags=0 
+2026-12-11T18:22:00.836669Z trial-ddspa-024 complete=True tx=2305182 rx=73418 pub_cpu=3008ms con_cpu=2272ms pub_rss=98388kB con_rss=40788kB flags=0 
+2026-12-11T18:22:26.479168Z trial-ddspa-025 complete=True tx=2305140 rx=73462 pub_cpu=2979ms con_cpu=2272ms pub_rss=98400kB con_rss=40788kB flags=0 
+2026-12-11T18:22:52.108523Z trial-plain-025 complete=True tx=2279194 rx=73086 pub_cpu=3031ms con_cpu=2060ms pub_rss=98436kB con_rss=42320kB flags=0 
+2026-12-11T18:23:18.094985Z trial-ddspa-026 complete=True tx=2305098 rx=73298 pub_cpu=2998ms con_cpu=2288ms pub_rss=98472kB con_rss=40772kB flags=0 
+2026-12-11T18:23:43.662923Z trial-plain-026 complete=True tx=2279152 rx=73026 pub_cpu=2983ms con_cpu=2072ms pub_rss=98404kB con_rss=42528kB flags=0 
+2026-12-11T18:24:09.541887Z trial-ddspa-027 complete=True tx=2305098 rx=73298 pub_cpu=3002ms con_cpu=2284ms pub_rss=98220kB con_rss=40788kB flags=0 
+2026-12-11T18:24:35.116153Z trial-plain-027 complete=True tx=2279110 rx=72966 pub_cpu=2976ms con_cpu=2060ms pub_rss=98548kB con_rss=40300kB flags=0 
+2026-12-11T18:25:00.881319Z trial-plain-028 complete=True tx=2279194 rx=73086 pub_cpu=2982ms con_cpu=2072ms pub_rss=98696kB con_rss=40468kB flags=0 
+2026-12-11T18:25:26.548958Z trial-ddspa-028 complete=True tx=2305098 rx=73298 pub_cpu=2999ms con_cpu=2348ms pub_rss=98396kB con_rss=40780kB flags=0 
+2026-12-11T18:25:53.742802Z trial-plain-029 complete=True tx=2279152 rx=73026 pub_cpu=2980ms con_cpu=2048ms pub_rss=98596kB con_rss=40272kB flags=0 
+2026-12-11T18:26:19.897825Z trial-ddspa-029 complete=True tx=2305140 rx=73358 pub_cpu=2986ms con_cpu=2312ms pub_rss=98468kB con_rss=40788kB flags=0 
+2026-12-11T18:26:45.447702Z trial-plain-030 complete=True tx=2279152 rx=73022 pub_cpu=2970ms con_cpu=2072ms pub_rss=98592kB con_rss=40496kB flags=0 
+2026-12-11T18:27:11.145012Z trial-ddspa-030 complete=True tx=2305098 rx=73298 pub_cpu=2969ms con_cpu=2260ms pub_rss=98408kB con_rss=40676kB flags=0 
+2026-12-11T18:27:11.669421Z campaign pass finished: 60 of 60 trials complete

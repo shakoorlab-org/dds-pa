@@ -34,6 +34,17 @@ enum Cmd {
         )]
         out: PathBuf,
     },
+    /// Export a built-in policy as a raw table (32768 little-endian u16
+    /// words) for C or C++ endpoints, and print its manifest as JSON. Refuses
+    /// a table that fails the linter.
+    Export {
+        /// Built-in policy version ("1.0.0" or "1.1.0").
+        #[arg(long, default_value = "1.0.0")]
+        policy_version: String,
+        /// Output path of the raw table.
+        #[arg(short, long)]
+        out: PathBuf,
+    },
     /// Verify P1–P6 and refuse to sign on failure.
     Lint {
         /// Table JSON path (or generate default if omitted).
@@ -180,6 +191,39 @@ fn run(cli: Cli) -> Result<(), String> {
             let d = MerkleDigest::from_table(&table);
             println!("wrote {} ({} entries)", out.display(), paqos::LUT_ENTRIES);
             println!("merkle_root={}", d.root_hex());
+        }
+        Cmd::Export {
+            policy_version,
+            out,
+        } => {
+            let table = PolicyTable::builtin(&policy_version)
+                .ok_or_else(|| format!("unknown built-in policy version {policy_version}"))?;
+            lint_for_signing(&table).map_err(|e| format!("refusing to export: {e}"))?;
+            let mut raw = Vec::with_capacity(paqos::LUT_ENTRIES * 2);
+            for w in table.as_packed_slice() {
+                raw.extend_from_slice(&w.to_le_bytes());
+            }
+            if let Some(parent) = out.parent() {
+                fs::create_dir_all(parent).map_err(|e| e.to_string())?;
+            }
+            fs::write(&out, &raw).map_err(|e| e.to_string())?;
+            let d = MerkleDigest::from_table(&table);
+            let full = paqos::digest::band_digests(&table);
+            let fp4: Vec<String> = full.iter().map(|x| hex::encode(&x[..4])).collect();
+            let fp8: Vec<String> = full.iter().map(|x| hex::encode(&x[..8])).collect();
+            let obj = serde_json::json!({
+                "policy": table.name,
+                "version": table.version,
+                "entries": paqos::LUT_ENTRIES,
+                "table_sha256": hex::encode(Sha256::digest(&raw)),
+                "root_v1": d.root_hex(),
+                "root_v2": hex::encode(paqos::digest::root_v2(&table)),
+                "pdigest64": hex::encode(d.to_wire64()),
+                "band_fingerprints_4": fp4,
+                "band_fingerprints_8": fp8,
+                "lint": "pass",
+            });
+            println!("{}", serde_json::to_string_pretty(&obj).unwrap());
         }
         Cmd::Lint { table } => {
             let table = load_or_default(&table)?;

@@ -1,0 +1,10 @@
+module ddspa {
+    // The H9 sample without the seven report fields of DDS-PA (seq, withheld,
+    // qcd, phb, tier, copy, flags). Baseline type of campaign H10.
+    struct H10Plain {
+        unsigned long long sent_steady_ns;
+        octet stream;                   // stream index in the catalogue
+        string<40> run_id;
+        sequence<octet, 32768> payload;
+    };
+};

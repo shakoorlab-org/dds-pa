@@ -1,0 +1,54 @@
+{
+ "trial": "trial-ddspa-008",
+ "arm": "ddspa",
+ "block": 8,
+ "run_id": "h108c8679921df7",
+ "started_utc": "2026-12-11T18:07:44.052514Z",
+ "segment_s": 3,
+ "tiers": "7,5,4,2",
+ "policy": "1.1.0",
+ "table_file": "policy-1.1.0.bin",
+ "publisher": {
+  "host": "user@ts7970.example",
+  "binary": "h10_endpoint_ddspa"
+ },
+ "consumer": {
+  "host": "iot@jetson.example",
+  "image": "ddspa-h10-fastdds:2.11.2",
+  "binary": "h10_endpoint_ddspa"
+ },
+ "counters": {
+  "ts7970": {
+   "before": {
+    "tx_bytes": 4606563646,
+    "rx_bytes": 5335899704,
+    "tx_packets": 6590624,
+    "rx_packets": 8747232
+   },
+   "after": {
+    "tx_bytes": 4608868828,
+    "rx_bytes": 5335973122,
+    "tx_packets": 6594091,
+    "rx_packets": 8747629
+   }
+  },
+  "jetson": {
+   "before": {
+    "tx_bytes": 4400420937,
+    "rx_bytes": 3374061679,
+    "tx_packets": 8303366,
+    "rx_packets": 5742933
+   },
+   "after": {
+    "tx_bytes": 4400497315,
+    "rx_bytes": 3376366681,
+    "tx_packets": 8303773,
+    "rx_packets": 5746396
+   }
+  }
+ },
+ "publisher_exit": 0,
+ "publisher_stderr": "",
+ "consumer_exit": 0,
+ "finished_utc": "2026-12-11T18:08:10.249689Z"
+}

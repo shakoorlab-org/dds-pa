@@ -1,0 +1,55 @@
+{
+ "note": "Post hoc replay of the recorded receipts. Not specified by the frozen protocol and not the code that ran on the consumer.",
+ "trials": 330,
+ "streams_replayed": 1140,
+ "flags": {
+  "replay": 16050,
+  "endpoint_at_end_of_stream": 16050,
+  "redundancy": 12600,
+  "omission": 3450,
+  "omission_at_end_record": 60,
+  "on_first_record_of_a_stream": 0
+ },
+ "same_flags_as_endpoint_in_every_trial": true,
+ "disagreements": [],
+ "late_receipts": 0,
+ "order": {
+  "streams_with_both_writers": 480,
+  "receipts_below_the_open_record": 0,
+  "receipts_after_end_record": 0,
+  "streams_without_end_record": 0
+ },
+ "records_held_at_once": {
+  "replay_per_stream": 1,
+  "endpoint_per_stream_max": 600,
+  "endpoint_per_stream_median": 240.0
+ },
+ "delay_to_flag_ms": {
+  "all": {
+   "flags": 16050,
+   "median_ms": 50.13,
+   "p99_ms": 159.9,
+   "max_ms": 804.45
+  },
+  "omission": {
+   "flags": 3450,
+   "median_ms": 86.3,
+   "p99_ms": 165.28,
+   "max_ms": 804.45
+  },
+  "redundancy": {
+   "flags": 12600,
+   "median_ms": 49.98,
+   "p99_ms": 55.38,
+   "max_ms": 72.4
+  }
+ },
+ "flags_per_arm": {
+  "exec-drop-copies": {
+   "redundancy": 12600
+  },
+  "exec-silent-drop": {
+   "omission": 3450
+  }
+ }
+}

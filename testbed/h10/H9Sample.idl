@@ -1,0 +1,15 @@
+module ddspa {
+    struct H9Sample {
+        unsigned long seq;              // source sequence number in the stream
+        unsigned long withheld;         // source samples withheld since the previous carried sample
+        unsigned long long sent_steady_ns;
+        unsigned short qcd;             // sample descriptor
+        unsigned short phb;             // reported treatment codeword
+        octet tier;                     // link tier used for classification
+        octet copy;                     // copy index, 0 is the first
+        octet flags;                    // bit 0: end-of-stream record
+        octet stream;                   // stream index in the catalogue
+        string<40> run_id;
+        sequence<octet, 32768> payload;
+    };
+};
